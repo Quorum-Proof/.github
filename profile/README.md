@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://quorumproof.com/">Website</a> &middot;
+  <a href="https://github.com/Quorum-Proof/quorumproof-verify">Open-Source CLI</a> &middot;
   <a href="https://quorumproof.com/mcp">Public MCP Server</a> &middot;
   <a href="https://quorumproof.com/tools/">Free Verification Tools</a> &middot;
   <a href="https://quorumproof.com/proof/">Signed Evidence Proof</a> &middot;
@@ -19,6 +20,12 @@
 </p>
 
 ---
+
+## Open-Source CLI (`quorumproof-verify`)
+
+- **Repository:** [github.com/Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) (MIT license, Python 3.10+, zero required runtime dependencies, 0 LLM calls)
+- **Latest Release:** [`v0.1.0`](https://github.com/Quorum-Proof/quorumproof-verify/releases/tag/v0.1.0)
+- **What it runs offline:** Fail-closed SHA-256 manifest, hash-chain, and optional Ed25519 signature verification (`quorumproof-verify bundle`), plus exact Decimal C#/.NET `MidpointRounding.ToEven` vs SQL Server `ROUND()` comparison (`quorumproof-verify rounding`).
 
 ## Live Public Verification Tools & Agent Endpoints (Zero Auth Required)
 
