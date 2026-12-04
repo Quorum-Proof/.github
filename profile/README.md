@@ -40,8 +40,14 @@ All calculators and verifiers execute deterministically with zero LLM verdict ca
 | **AWS RDS Extended Support Pricing Calculator** | [quorumproof.com/tools/rds-sql-extended-support-calculator/](https://quorumproof.com/tools/rds-sql-extended-support-calculator/) | Model Years 1-2 vs Year 3 vCPU-hour Extended Support fees across primary instances, Multi-AZ standbys, and read replicas |
 | **Google Workspace MCP Quota Calculator** | [quorumproof.com/tools/workspace-mcp-quota-calculator/](https://quorumproof.com/tools/workspace-mcp-quota-calculator/) | Estimate per-operation Workspace MCP API fan-out, `5,000/day` circuit breakers, and April 1 Scaled Tier overage exposure |
 | **Live Domain Security Auditor** | [quorumproof.com/tools/domain-security-audit/](https://quorumproof.com/tools/domain-security-audit/) | Live DNS-over-HTTPS audit for DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT with a locally verifiable SHA-256 receipt |
+| **Spreadsheet Compare** | [quorumproof.com/tools/spreadsheet-compare/](https://quorumproof.com/tools/spreadsheet-compare/) | Compare Excel or CSV exports by a unique row key and identify added, removed, and changed rows in your browser |
+| **Compare Two Lists** | [quorumproof.com/tools/compare-two-lists/](https://quorumproof.com/tools/compare-two-lists/) | Compare two pasted lists or Excel columns and count missing or extra copies of repeated invoice or roster IDs |
+| **SPF Record Checker** | [quorumproof.com/tools/spf-checker/](https://quorumproof.com/tools/spf-checker/) | Look up the SPF TXT record for a sending domain and inspect the published sender rules and final `all` or `redirect` behavior |
+| **DMARC Record Checker** | [quorumproof.com/tools/dmarc-checker/](https://quorumproof.com/tools/dmarc-checker/) | Look up the published DMARC policy, alignment settings, and reporting address |
 | **Database End-of-Support Dates Registry** | [quorumproof.com/tools/database-end-of-support-dates/](https://quorumproof.com/tools/database-end-of-support-dates/) | Structured 2026-2027 End-of-Support deadlines for SQL Server, AWS RDS MySQL/PostgreSQL, MongoDB 7.0, Oracle 19c, and UKG |
 | **OpenAPI 3.1 Specification** | [quorumproof.com/openapi.json](https://quorumproof.com/openapi.json) | Machine-readable schema for all public QuorumProof HTTP endpoints |
+
+In the Spreadsheet Compare example, two invoice exports both total $175.00. Comparing by invoice ID finds a removed invoice, an added invoice, and a one-cent change on an existing invoice.
 
 ### Connect Any MCP Client in 5 Seconds
 
